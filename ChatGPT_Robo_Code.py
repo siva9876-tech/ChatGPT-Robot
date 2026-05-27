@@ -9,7 +9,7 @@ import threading
 import sys
 
 # ================= API =================
-openai.api_key = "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"
+openai.api_key = "API_KEY"
 
 # ================= GPIO =================
 GPIO.setwarnings(False)
