@@ -17,8 +17,8 @@ The ChatGPT-Powered Adaptation System for Human–Robot Interaction (HRI) is an 
 ✅ Adaptive and context-aware responses\
 ✅ Cost-effective and scalable robotic architecture\
 ## 🏗️ System Architecture
+<img width="1105" height="613" alt="Screenshot 2026-05-26 194343" src="https://github.com/user-attachments/assets/6cc90fd1-47aa-4274-90b6-33fdb17b0ce5" />
 
-![Alt Text](file:///C:/Users/SIVAM/OneDrive/Pictures/Screenshots/Screenshot%202026-05-26%20194343.png)
 ## 🔧 Hardware Components
 | 🧩 Component              | 📌 Description                              |
 | ------------------------- | ------------------------------------------- |
